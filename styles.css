@@ -1,0 +1,97 @@
+header {
+    background-color: rgb(25, 22, 75);
+    font-size: 20px;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+}
+
+header img {
+    vertical-align: bottom;
+}
+
+header a {
+     color: rgb(240, 228, 215);
+     text-decoration: none;
+
+}
+
+div {
+    max-width: 1600px;
+    margin: 0 auto
+}
+
+body {
+    background-color: rgb(240, 228, 215);
+    background-image: url("icons/backgroung-img.png");
+    background-repeat: repeat;
+    margin: 0;
+}
+
+li a img {
+    display: block;
+}
+
+h1 {
+    font-size: 70px;
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.recipe-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+.recipe-list img {
+    width: 100%;
+    height: auto;
+}
+
+.recipe-list a {
+    font-size: 35px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    color: black;
+    text-decoration: none;
+
+}
+
+footer {
+    background-color: rgb(25, 22, 75);
+    font-size: 20px;
+    padding: 20px;
+    border-top: 5px solid rgb(196, 82, 101);
+}
+
+footer p {
+    color: rgb(240, 228, 215);
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
